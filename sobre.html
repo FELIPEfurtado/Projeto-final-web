@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sobre — Melody Makers</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+      /* Pequenas melhorias locais de estilo para a página Sobre */
+      .hero {
+        background: linear-gradient(180deg, rgba(20,36,61,0.95), rgba(20,36,61,0.85)), url('imagem/banner-sobre.jpg') center/cover no-repeat;
+        color: #fff;
+        padding: 120px 0 80px;
+      }
+      .card-skill { background: rgba(255,255,255,0.03); border: 0; }
+      .team-photo { width: 120px; height: 120px; object-fit: cover; border-radius: 50%; }
+      .values li { margin-bottom: 0.5rem; }
+      .timeline { border-left: 3px solid rgba(255,255,255,0.08); padding-left: 1.25rem; }
+      footer .logo { height: 60px; }
+    </style>
+  </head>
+  <body>
+
+    <!-- NAVBAR -->
+    <nav class="navbare navbar navbar-expand-lg fixed-top py-2">
+      <div class="container">
+        <a class="navbar-brand m-0 p-0" href="index.html">
+          <img class="logo" src="imagem/logo.png" alt="Logo Melody Makers">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll"
+          aria-controls="navbarScroll" aria-expanded="false" aria-label="Alternar navegação">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarScroll">
+          <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll">
+            <li class="nav-item" style="background-color: white;">
+              <a class="nav-link" href="index.html" style="color: black;">Catálogo</a>
+            </li>
+            <li class="nav-item" style="background-color: white;">
+              <a class="nav-link active" aria-current="page" href="sobre.html" style="color: black;">Sobre</a>
+            </li>
+            <li class="nav-item" style="background-color: white;">
+              <a class="nav-link" href="faleconosco.html" style="color: black;">Contato</a>
+            </li>
+          </ul>
+
+          <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Buscar">
+            <button class="btn btn-outline-primary" type="submit">Procurar</button>
+          </form>
+          <!-- BOTÃO DE CONTRASTE -->
+      <button id="btn-contraste" class="btn btn-warning ms-3">Contraste</button>
+        </div>
+      </div>
+    </nav>
+
+    <div style="height: 100px;"></div>
+
+    <!-- HERO -->
+    <header class="hero text-center">
+      <div class="container">
+        <h1 class="display-5 fw-bold">Melody Makers</h1>
+        <p class="lead mb-4">Instrumentos com alma: harmonia entre design, timbre e tradição.</p>
+        <a href="index.html" class="btn btn-outline-light btn-lg">Voltar para o Catalogo</a>
+      </div>
+    </header>
+
+    <!-- MISSÃO & VALORES -->
+    <section class="container py-5 text-white">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <h2>Nossa missão</h2>
+          <p class="mb-4">Desenvolver instrumentos que inspiram músicos de todos os níveis, preservando técnicas artesanais e incorporando inovações que valorizam o som e a experiência do artista.</p>
+
+          <h3>Valores</h3>
+          <ul class="values list-unstyled">
+            <li>• Qualidade artesanal e atenção ao detalhe</li>
+            <li>• Sustentabilidade nas escolhas de material</li>
+            <li>• Atendimento humano e suporte ao músico</li>
+            <li>• Inovação sem perder a tradição</li>
+          </ul>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="card card-skill p-4 text-white">
+            <h4 class="mb-3">O que fazemos</h4>
+            <p>Projetamos e comercializamos instrumentos acústicos e elétricos, acessórios selecionados e oferecemos conteúdo educativo para músicos — desde iniciantes até profissionais.</p>
+
+            <div class="row mt-3 gy-2">
+              <div class="col-6"><strong>Atendimento personalizado</strong></div>
+              <div class="col-6">Consultoria para escolha do instrumento</div>
+
+              <div class="col-6"><strong>Reparos & regulagem</strong></div>
+              <div class="col-6">Serviço técnico especializado</div>
+
+              <div class="col-6"><strong>Envio seguro</strong></div>
+              <div class="col-6">Embalagem e logística confiáveis</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section class="container py-5 text-white">
+      <h3 class="mb-4">Nossa trajetória</h3>
+      <div class="row">
+        <div class="col-md-6 timeline">
+          <h5>2020 — Fundação</h5>
+          <p>Iniciamos como uma oficina pequena, focada em restauração de instrumentos e atendendo músicos locais.</p>
+
+          <h5>2022 — Expansão</h5>
+          <p>Ampliamos a linha própria de instrumentos e inauguramos o canal de vendas online.</p>
+
+          <h5>2024 — Comunidade</h5>
+          <p>Passamos a oferecer workshops, conteúdo educativo e parcerias com escolas de música.</p>
+        </div>
+
+        <div class="col-md-6">
+          <img src="imagem/Atelier.png" width="350px" alt="Atelier Melody Makers" class="img-fluid rounded shadow-sm">
+        </div>
+      </div>
+    </section>
+
+    <!-- EQUIPE -->
+    <section class="container py-5 text-white">
+      <h3 class="mb-4">Nossa equipe</h3>
+      <div class="row g-4">
+        <div class="col-sm-6 col-md-3 text-center">
+          <img src="imagem/Chefeluiteri.png" alt="Foto - Luthier" class="team-photo mb-3 shadow-sm">
+          <h5 class="mb-0">Carlos Silva</h5>
+          <small>Luthier-chefe</small>
+        </div>
+
+        <div class="col-sm-6 col-md-3 text-center">
+          <img src="imagem/Designer.png" alt="Foto - Designer" class="team-photo mb-3 shadow-sm">
+          <h5 class="mb-0">Mariana Costa</h5>
+          <small>Design & Acabamento</small>
+        </div>
+
+        <div class="col-sm-6 col-md-3 text-center">
+          <img src="imagem/lucas.png" alt="Foto - Suporte" class="team-photo mb-3 shadow-sm">
+          <h5 class="mb-0">Lucas Pereira</h5>
+          <small>Suporte técnico</small>
+        </div>
+
+        <div class="col-sm-6 col-md-3 text-center">
+          <img src="imagem/ana.png" alt="Foto - Marketing" class="team-photo mb-3 shadow-sm">
+          <h5 class="mb-0">Ana Ribeiro</h5>
+          <small>Comunicação</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAMADA PARA AÇÃO -->
+    <section class="container py-5 text-center text-white">
+      <h4>Pronto para encontrar seu próximo instrumento?</h4>
+      <p class="mb-3">Visite nossa loja e experimente o timbre e a qualidade Melody Makers.</p>
+      <a href="faleconosco.html" class="btn btn-primary btn-lg">Fale conosco</a>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer class="bg-dark text-white text-center p-4 mt-5">
+      <div class="container d-md-flex justify-content-between align-items-center">
+        <div class="mb-3 mb-md-0">
+          <img src="imagem/logo.png" alt="Logo" class="logo">
+        </div>
+        <div>
+          <p class="mb-0">&copy; 2025 — Melody Makers</p>
+          <small>Rua da Música, 123 — Cidade Exemplo</small>
+        </div>
+        <div>
+          <a href="#" class="text-white me-2">Instagram</a>
+          <a href="#" class="text-white">Twitter</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

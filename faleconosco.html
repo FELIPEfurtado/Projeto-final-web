@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fale Conosco - Melody Makers</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- ======= NAVBAR ======= -->
+  <header>
+    <nav class="navbare navbar navbar-expand-lg fixed-top py-2">
+      <div class="container">
+        <!-- LOGO -->
+        <a class="navbar-brand m-0 p-0" href="index.html">
+          <img class="logo" src="imagem/logo.png" alt="Logo Melody Makers">
+        </a>
+
+        <!-- BOTÃO MOBILE -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll"
+          aria-controls="navbarScroll" aria-expanded="false" aria-label="Alternar navegação">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- LINKS -->
+        <div class="collapse navbar-collapse" id="navbarScroll">
+          <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html" style="color: black;">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="sobre.html" style="color: black;">Sobre</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="faleconosco.html" style="color: black;">Fale Conosco</a>
+            </li>
+          </ul>
+          <button id="btn-contraste" class="btn btn-warning ms-3">Alto Contraste</button>
+
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Espaço por causa do navbar fixo -->
+  <div style="height: 100px;"></div>
+
+  <!-- ======= CONTEÚDO PRINCIPAL ======= -->
+  <main class="container text-light">
+    <h1 class="text-center mb-4">Fale Conosco</h1>
+
+    <div class="row">
+      <!-- Informações de contato -->
+      <div class="col-md-6 mb-4">
+        <h4>📍 Nossos Contatos</h4>
+        <p><strong>Endereço:</strong> Rua das Cordas, 123 - São Paulo, SP</p>
+        <p><strong>Telefone:</strong> (11) 99999-9999</p>
+        <p><strong>E-mail:</strong> contato@melodymakers.com.br</p>
+        <p><strong>Horário de atendimento:</strong> Segunda a Sexta, das 9h às 18h</p>
+
+        <hr>
+        <p>Queremos ouvir você! Envie sua dúvida, sugestão ou comentário — responderemos o quanto antes. 🎵</p>
+      </div>
+
+      <!-- Formulário -->
+      <div class="col-md-6">
+        <h4>📧 Envie sua mensagem</h4>
+        <form id="formContato" class="bg-light p-4 rounded shadow">
+          <div class="mb-3">
+            <label for="nome" class="form-label">Nome completo:</label>
+            <input type="text" class="form-control" id="nome" placeholder="Digite seu nome">
+          </div>
+
+          <div class="mb-3">
+            <label for="email" class="form-label">E-mail:</label>
+            <input type="email" class="form-control" id="email" placeholder="Digite seu e-mail">
+          </div>
+
+          <div class="mb-3">
+            <label for="telefone" class="form-label">Telefone:</label>
+            <input type="text" class="form-control" id="telefone" placeholder="(00) 00000-0000">
+          </div>
+
+          <div class="mb-3">
+            <label for="mensagem" class="form-label">Mensagem:</label>
+            <textarea class="form-control" id="mensagem" rows="4" placeholder="Digite sua mensagem..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary w-100">Enviar Mensagem</button>
+        </form>
+
+        <p id="msgSucesso" class="mt-3 text-success fw-bold" style="display:none;">✅ Mensagem enviada com sucesso!</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- ======= FOOTER ======= -->
+  <footer class="bg-dark text-white text-center p-3 mt-5">
+    <p>&copy; 2025 - Melody Makers</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

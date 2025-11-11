@@ -1,0 +1,34 @@
+.navbare{
+    background-color: #14243D;
+    height: 80px;
+}
+.fundomain{
+    background-color: #f7f7fc;
+     display: flex;
+    flex-direction: row;
+    padding: 20px;
+    justify-content: space-around;
+    border-left: #14243D solid 18px;
+    border-right: #14243D solid 18px;
+    border-radius: 25px;
+}
+
+.logo{
+    border: black, 2px solid;
+    border-radius: 100px;
+    width: 140px;
+}
+.fundosobre{
+    background-color: #14243D;
+    color: aliceblue;
+}
+
+.item{
+    transition: .35s;
+    cursor: pointer;
+}
+
+.conteiner:hover > :not(:hover){
+    opacity: .4;
+    transform:scale(0.9);
+}
